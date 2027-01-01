@@ -23,6 +23,14 @@ Select an image to see it at full size. Each row shows the new character portrai
 3. Open **Mods → Install a mod…**, select the ZIP, and review the code before trusting it. Enable Expanded first, then Forgotten Archetypes. Choose a separate save for testing.
 4. Restart, choose **Start modded**, then search for the duelist by name in **New Run**.
 
+### Missing individual card pictures?
+
+Forgotten Archetypes uses the card pictures installed by Rogue Duelist and Expanded. Its cover script only changes the pack wrappers.
+
+1. Check that Expanded 4.0.0 is enabled first with all five eras. Under Expanded's device settings, try Compact artwork, restart and choose **Start modded**.
+2. If pictures are still blank, open Expanded's **Installation information** and use **Repair installation** or **Retry**. Offline users may need the matching complete All-in-One-Offline ZIP. Keep the artwork cache until you have a way to restore the files.
+3. If the same cards still fail, [report the card names](https://github.com/MikJohns/Forgotten-Archetypes/issues) with a screenshot, game and mod versions, device, artwork quality and where the picture went missing.
+
 ## Choose your starter
 
 | Duelist | Pack | First play to try |
@@ -57,3 +65,22 @@ Five duelists, ten packs. Download **Forgotten-Archetypes.zip** from Releases an
 * Nix, Kit and Sol retain their v0.2.1 portraits and card pools. No changes to duel rules or saves.
 
 Tested solo drafts and early interactions on Rogue Duelist 0.2.74. Full campaigns, multiplayer and alternate era combinations remain untested. Please report the duelist, challenge level and starting pool with any issues.
+
+
+## Chapter posters
+
+### Aliens, Watts & Hazy Flames
+
+![Nix, Kit and Sol](Aliens-Watts-Hazy-Flames.png)
+
+| Nix Vale | Kit Relay | Sol Ash |
+| --- | --- | --- |
+| [![Nix-First-Contact](Nix-First-Contact.png)](Nix-First-Contact.png) | [![Kit-Live-Wire](Kit-Live-Wire.png)](Kit-Live-Wire.png) | [![Sol-Cinder-Crown](Sol-Cinder-Crown.png)](Sol-Cinder-Crown.png) |
+
+### The Midnight Shift
+
+![Elias and Mina](The-Midnight-Shift.png)
+
+| Elias Rook | Mina Bell |
+| --- | --- |
+| [![Elias-Last-Responder](Elias-Last-Responder.png)](Elias-Last-Responder.png) | [![Mina-Midnight-Matinee](Mina-Midnight-Matinee.png)](Mina-Midnight-Matinee.png) |
