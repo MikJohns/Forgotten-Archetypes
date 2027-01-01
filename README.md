@@ -4,6 +4,16 @@ A fan-made add-on for [Rogue Duelist Expanded](https://github.com/tKwNw/Rogue-Du
 
 [Download the mod ZIP](https://github.com/MikJohns/Forgotten-Archetypes/releases/download/v0.2.0/Forgotten-Archetypes.zip) · [Report a problem](https://github.com/MikJohns/Forgotten-Archetypes/issues)
 
+## Duelists and pack covers
+
+Select an image to see it at full size. Each row shows the duelist’s starting cards and relic alongside their personal pack and support booster.
+
+| In-game loadout | Duelist pack | Support booster |
+| :---: | :---: | :---: |
+| [<img src="nix.png" width="235" alt="Nix Vale starting cards and relic">](nix.png)<br>**Nix Vale** | [<img src="nix-draft.png" width="235" alt="Alien pack featuring Alien Warrior">](nix-draft.png)<br>**Alien** | [<img src="nix-booster.png" width="235" alt="First Contact featuring Cosmic Fortress Gol'gar">](nix-booster.png)<br>**First Contact** |
+| [<img src="kit.png" width="235" alt="Kit Relay starting cards and relic">](kit.png)<br>**Kit Relay** | [<img src="kit-draft.png" width="235" alt="Watt pack featuring Wattcobra">](kit-draft.png)<br>**Watt** | [<img src="kit-booster.png" width="235" alt="Live Wire featuring Wattchimera">](kit-booster.png)<br>**Live Wire** |
+| [<img src="sol.png" width="235" alt="Sol Ash starting cards and relic">](sol.png)<br>**Sol Ash** | [<img src="sol-draft.png" width="235" alt="Hazy Flame pack featuring Hazy Flame Cerbereus">](sol-draft.png)<br>**Hazy Flame** | [<img src="sol-booster.png" width="235" alt="Cinder Crown featuring Hazy Flame Basiltrice">](sol-booster.png)<br>**Cinder Crown** |
+
 ## Installation
 
 1. Use Rogue Duelist 0.2.74 and Expanded 4.0.0 with all five eras enabled. Back up your save between runs.
