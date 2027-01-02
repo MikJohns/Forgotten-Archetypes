@@ -2,7 +2,7 @@
 
 A fan-made add-on for [Rogue Duelist Expanded](https://github.com/tKwNw/Rogue-Duelist-Expanded) by MikJohns. Five playable duelists and ten themed packs.
 
-[Download the mod ZIP](https://github.com/MikJohns/Forgotten-Archetypes/releases/download/v0.3.1/Forgotten-Archetypes.zip) · [Report a problem](https://github.com/MikJohns/Forgotten-Archetypes/issues)
+[Download the mod ZIP](https://github.com/MikJohns/Forgotten-Archetypes/releases/latest/download/Forgotten-Archetypes.zip) · [Report a problem](https://github.com/MikJohns/Forgotten-Archetypes/issues)
 
 ## Duelists and pack covers
 
@@ -18,14 +18,14 @@ Select an image to see it at full size. Each row shows the new character portrai
 
 ## Installation
 
-1. Use Rogue Duelist 0.2.74 and Expanded 4.0.0 with all five eras enabled. Back up your save between runs.
+1. Use Rogue Duelist 0.2.75 and Expanded 4.0.0 with all five eras enabled. Back up your save between runs.
 2. Download **Forgotten-Archetypes.zip** from Releases. Leave it zipped. The GitHub source archives are not game installers.
 3. Open **Mods → Install a mod…**, select the ZIP, and review the code before trusting it. Enable Expanded first, then Forgotten Archetypes. Choose a separate save for testing.
 4. Restart, choose **Start modded**, then search for the duelist by name in **New Run**.
 
 ### Missing individual card pictures?
 
-Forgotten Archetypes uses the card pictures installed by Rogue Duelist and Expanded. Its cover script only changes the pack wrappers.
+Forgotten Archetypes uses the card pictures installed by Rogue Duelist and Expanded. Version 0.3.3 also retries broken custom deck editor thumbnails using installed artwork.
 
 1. Check that Expanded 4.0.0 is enabled first with all five eras. Under Expanded's device settings, try Compact artwork, restart and choose **Start modded**.
 2. If pictures are still blank, open Expanded's **Installation information** and use **Repair installation** or **Retry**. Offline users may need the matching complete All-in-One-Offline ZIP. Keep the artwork cache until you have a way to restore the files.
@@ -45,7 +45,7 @@ Each duelist starts with four fixed cards and opens two personal packs and two s
 
 ## Cover art and compatibility
 
-The ZIP includes original portrait wrappers. The small JavaScript module in code/main.js draws alternate covers from locally installed card art. It needs no external service and does not change duel rules or saves. It targets the 0.2.74 game loader. Later builds may show the portrait wrappers instead.
+The ZIP includes original portrait wrappers. The small JavaScript module in code/main.js draws alternate covers from locally installed card art. It needs no external service and does not change duel rules or saves. All ten illustrated covers were verified on Windows with Rogue Duelist 0.2.75 and Compact artwork. Linux and mobile remain unverified.
 
 ## The Midnight Shift • v0.3.1
 
@@ -84,3 +84,4 @@ Tested solo drafts and early interactions on Rogue Duelist 0.2.74. Full campaign
 | Elias Rook | Mina Bell |
 | --- | --- |
 | [![Elias-Last-Responder](Elias-Last-Responder.png)](Elias-Last-Responder.png) | [![Mina-Midnight-Matinee](Mina-Midnight-Matinee.png)](Mina-Midnight-Matinee.png) |
+
